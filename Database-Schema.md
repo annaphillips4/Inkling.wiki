@@ -19,6 +19,7 @@
 | id                | integer   | not null, primary key     |
 | name   | string | not null, default:'Untitled' |
 | color | string |  |
+| notes | text | |
 | userId | integer | not null, foreign key |
 
 * `userId` references `users` table
