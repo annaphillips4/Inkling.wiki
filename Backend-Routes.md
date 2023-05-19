@@ -14,3 +14,18 @@ This web app uses the following API routes to dynamically update the page to cre
 * A logged in user can CRUD notebooks to organize their notes.
   * `GET /api/notebooks`
   * `POST /api/notebooks`
+
+  * `GET /api/notebooks/#id`
+  * `PUT /api/notebooks/#id`
+  * `DELETE /api/notebooks/#id`
+
+## Notes
+* A logged in user can CRUD notes.
+  * `GET /api/notes`
+  * `GET /api/notebooks/#notebookId/notes`
+  * `POST /api/notebooks/#notebookId/notes`
+
+  * `GET /api/notes/#id`
+  * `PUT /api/notes/#id`
+  * `DELETE /api/notes/#id`
+
