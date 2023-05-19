@@ -15,9 +15,9 @@ This web app uses the following API routes to dynamically update the page to cre
   * `GET /api/notebooks`
   * `POST /api/notebooks`
 
-  * `GET /api/notebooks/#id`
-  * `PUT /api/notebooks/#id`
-  * `DELETE /api/notebooks/#id`
+  * `GET /api/notebooks/#notebookId`
+  * `PUT /api/notebooks/#notebookId`
+  * `DELETE /api/notebooks/#notebookId`
 
 ## Notes
 * A logged in user can CRUD notes.
@@ -25,7 +25,7 @@ This web app uses the following API routes to dynamically update the page to cre
   * `GET /api/notebooks/#notebookId/notes`
   * `POST /api/notebooks/#notebookId/notes`
 
-  * `GET /api/notes/#id`
-  * `PUT /api/notes/#id`
-  * `DELETE /api/notes/#id`
+  * `GET /api/notes/#notesId`
+  * `PUT /api/notes/#notesId`
+  * `DELETE /api/notes/#notesId`
 
