@@ -30,10 +30,23 @@
 | id                | integer   | not null, primary key     |
 | name   | string | not null, default:'Untitled' |
 | content | text | |
-| editAuth | integer | foreign key |
+| public | boolean | default:False |
+| userId | integer | foreign key |
 | notebookId | integer | foreign key |
 | created_at    | datetime  | not null              |
 | updated_at    | datetime  | not null              |
 
-* `editAuth` references `users` table
+* `userId` references `users` table
 * `notebookId` references `notebooks` table
+
+## `user_note`
+| column name | data type | details                         |
+|-------------|-----------|---------------------------------|
+| userId | integer | foreign key |
+| noteId | integer | foreign key |
+| editPriv | boolean | default:false |
+
+* `userId` references `users` table
+* `noteId` references `notes` table
+
+![Inkling](https://github.com/annaphillips4/Inkling/assets/108772661/515d65f2-1840-4c29-81d4-3a35e5aae4eb)
